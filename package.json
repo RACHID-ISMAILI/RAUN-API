@@ -1,0 +1,11 @@
+{
+  "name": "raun-vercel-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.56.0",
+    "firebase-admin": "^12.5.0"
+  }
+}
